@@ -7,16 +7,10 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Zamorano",
-      "overall": 88,
-      "item_id": "67186651",
+      "player": "Vialli",
+      "overall": 89,
+      "item_id": "67342564",
       "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Francescoli",
-      "overall": 88,
-      "item_id": "67383913",
-      "finish": "BASE"
     },
     {
       "player": "Šašić",
@@ -28,6 +22,12 @@
       "player": "Vialli",
       "overall": 89,
       "item_id": "233700",
+      "finish": "BASE"
+    },
+    {
+      "player": "Litmanen",
+      "overall": 88,
+      "item_id": "5673",
       "finish": "BASE"
     }
   ],
@@ -45,9 +45,9 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Gabriel",
-      "overall": 91,
-      "item_id": "134450308",
+      "player": "Sinclair",
+      "overall": 92,
+      "item_id": "100889655",
       "finish": "BASE"
     },
     {
@@ -57,13 +57,19 @@
       "finish": "BASE"
     },
     {
-      "player": "Blanc",
-      "overall": 90,
-      "item_id": "100901739",
+      "player": "Shaw",
+      "overall": 91,
+      "item_id": "67355083",
       "finish": "BASE"
     }
   ],
   "Season 1": [
+    {
+      "player": "Brunner",
+      "overall": 88,
+      "item_id": "67382990",
+      "finish": "PRISTINE HOLO"
+    },
     {
       "player": "Harder",
       "overall": 88,
@@ -71,33 +77,9 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Godts",
-      "overall": 88,
-      "item_id": "50590026",
-      "finish": "BASE"
-    },
-    {
-      "player": "Jacobo Ramón",
-      "overall": 87,
-      "item_id": "67179830",
-      "finish": "HOLO"
-    },
-    {
       "player": "Mora",
       "overall": 87,
       "item_id": "67188263",
-      "finish": "HOLO"
-    },
-    {
-      "player": "Bonny",
-      "overall": 87,
-      "item_id": "67368429",
-      "finish": "HOLO"
-    },
-    {
-      "player": "Thompson",
-      "overall": 87,
-      "item_id": "67383677",
       "finish": "HOLO"
     },
     {
@@ -122,6 +104,24 @@
       "player": "Alajbegović",
       "overall": 86,
       "item_id": "67184397",
+      "finish": "BASE"
+    },
+    {
+      "player": "Bischof",
+      "overall": 86,
+      "item_id": "67372629",
+      "finish": "HOLO"
+    },
+    {
+      "player": "Yohannes",
+      "overall": 86,
+      "item_id": "67386815",
+      "finish": "HOLO"
+    },
+    {
+      "player": "Mora",
+      "overall": 87,
+      "item_id": "50411047",
       "finish": "BASE"
     }
   ]
