@@ -33,6 +33,12 @@
   ],
   "Holographics": [
     {
+      "player": "Angerer",
+      "overall": 92,
+      "item_id": "67335157",
+      "finish": "PRISTINE HOLO"
+    },
+    {
       "player": "Prinz",
       "overall": 92,
       "item_id": "67384140",
@@ -51,15 +57,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Miyama",
-      "overall": 90,
-      "item_id": "67335866",
-      "finish": "BASE"
-    },
-    {
-      "player": "Nedvěd",
-      "overall": 89,
-      "item_id": "67115099",
+      "player": "Shaw",
+      "overall": 91,
+      "item_id": "67355083",
       "finish": "BASE"
     }
   ],
