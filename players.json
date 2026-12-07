@@ -7,27 +7,27 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Litmanen",
-      "overall": 88,
-      "item_id": "67114537",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Zamorano",
-      "overall": 88,
-      "item_id": "67186651",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Keßler",
-      "overall": 88,
-      "item_id": "67335237",
+      "player": "Vialli",
+      "overall": 89,
+      "item_id": "67342564",
       "finish": "PRISTINE HOLO"
     },
     {
       "player": "Šašić",
       "overall": 89,
       "item_id": "226306",
+      "finish": "BASE"
+    },
+    {
+      "player": "Vialli",
+      "overall": 89,
+      "item_id": "233700",
+      "finish": "BASE"
+    },
+    {
+      "player": "Gomez",
+      "overall": 87,
+      "item_id": "67259282",
       "finish": "BASE"
     }
   ],
@@ -36,6 +36,12 @@
       "player": "Angerer",
       "overall": 92,
       "item_id": "67335157",
+      "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Prinz",
+      "overall": 92,
+      "item_id": "67384140",
       "finish": "PRISTINE HOLO"
     },
     {
@@ -51,15 +57,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Foudy",
-      "overall": 90,
-      "item_id": "67180472",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Miyama",
-      "overall": 90,
-      "item_id": "67335866",
+      "player": "Shaw",
+      "overall": 91,
+      "item_id": "67355083",
       "finish": "BASE"
     }
   ],
