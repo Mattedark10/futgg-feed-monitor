@@ -33,16 +33,16 @@
   ],
   "Holographics": [
     {
-      "player": "Angerer",
+      "player": "Müller",
       "overall": 92,
-      "item_id": "67335157",
-      "finish": "PRISTINE HOLO"
+      "item_id": "67298912",
+      "finish": "BASE"
     },
     {
-      "player": "Sinclair",
+      "player": "Prinz",
       "overall": 92,
-      "item_id": "100889655",
-      "finish": "BASE"
+      "item_id": "67384140",
+      "finish": "PRISTINE HOLO"
     },
     {
       "player": "Nedvěd",
@@ -51,15 +51,15 @@
       "finish": "BASE"
     },
     {
-      "player": "Foudy",
-      "overall": 90,
-      "item_id": "67180472",
-      "finish": "PRISTINE HOLO"
-    },
-    {
       "player": "Miyama",
       "overall": 90,
       "item_id": "67335866",
+      "finish": "BASE"
+    },
+    {
+      "player": "Nedvěd",
+      "overall": 89,
+      "item_id": "67115099",
       "finish": "BASE"
     }
   ],
