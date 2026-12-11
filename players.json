@@ -7,15 +7,15 @@
       "finish": "PRISTINE HOLO"
     },
     {
+      "player": "Pedersen",
+      "overall": 89,
+      "item_id": "67155721",
+      "finish": "BASE"
+    },
+    {
       "player": "Litmanen",
       "overall": 88,
       "item_id": "67114537",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Zamorano",
-      "overall": 88,
-      "item_id": "67186651",
       "finish": "PRISTINE HOLO"
     },
     {
@@ -33,16 +33,16 @@
   ],
   "Holographics": [
     {
-      "player": "Müller",
-      "overall": 92,
-      "item_id": "67298912",
-      "finish": "BASE"
-    },
-    {
       "player": "Prinz",
       "overall": 92,
       "item_id": "67384140",
       "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Sinclair",
+      "overall": 92,
+      "item_id": "100889655",
+      "finish": "BASE"
     },
     {
       "player": "Nedvěd",
