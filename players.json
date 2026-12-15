@@ -13,10 +13,10 @@
       "finish": "BASE"
     },
     {
-      "player": "Milito",
+      "player": "Paulo Futre",
       "overall": 88,
-      "item_id": "67371135",
-      "finish": "PRISTINE HOLO"
+      "item_id": "67322965",
+      "finish": "BASE"
     },
     {
       "player": "Šašić",
@@ -45,21 +45,21 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Sinclair",
-      "overall": 92,
-      "item_id": "100889655",
-      "finish": "BASE"
-    },
-    {
       "player": "Nedvěd",
       "overall": 90,
       "item_id": "100669531",
       "finish": "BASE"
     },
     {
-      "player": "Shaw",
-      "overall": 91,
-      "item_id": "67355083",
+      "player": "Drogba",
+      "overall": 90,
+      "item_id": "100694728",
+      "finish": "BASE"
+    },
+    {
+      "player": "Blanc",
+      "overall": 90,
+      "item_id": "100901739",
       "finish": "BASE"
     }
   ],
@@ -69,6 +69,12 @@
       "overall": 88,
       "item_id": "67368151",
       "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Brunner",
+      "overall": 88,
+      "item_id": "50605774",
+      "finish": "BASE"
     },
     {
       "player": "Mastantuono",
@@ -113,16 +119,10 @@
       "finish": "HOLO"
     },
     {
-      "player": "Nico Paz",
-      "overall": 87,
-      "item_id": "67386710",
-      "finish": "BASE"
-    },
-    {
-      "player": "Alajbegović",
+      "player": "Yohannes",
       "overall": 86,
-      "item_id": "67184397",
-      "finish": "BASE"
+      "item_id": "67386815",
+      "finish": "HOLO"
     }
   ]
 }
