@@ -45,21 +45,21 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Sinclair",
-      "overall": 92,
-      "item_id": "100889655",
-      "finish": "BASE"
-    },
-    {
       "player": "Nedvěd",
       "overall": 90,
       "item_id": "100669531",
       "finish": "BASE"
     },
     {
-      "player": "Hurst",
-      "overall": 88,
-      "item_id": "67190958",
+      "player": "Drogba",
+      "overall": 90,
+      "item_id": "100694728",
+      "finish": "BASE"
+    },
+    {
+      "player": "Blanc",
+      "overall": 90,
+      "item_id": "100901739",
       "finish": "BASE"
     }
   ],
