@@ -7,10 +7,16 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Pedersen",
-      "overall": 89,
-      "item_id": "67155721",
-      "finish": "BASE"
+      "player": "Litmanen",
+      "overall": 88,
+      "item_id": "67114537",
+      "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Keßler",
+      "overall": 88,
+      "item_id": "67335237",
+      "finish": "PRISTINE HOLO"
     },
     {
       "player": "Milito",
@@ -23,21 +29,9 @@
       "overall": 89,
       "item_id": "226306",
       "finish": "BASE"
-    },
-    {
-      "player": "Vialli",
-      "overall": 89,
-      "item_id": "233700",
-      "finish": "BASE"
     }
   ],
   "Holographics": [
-    {
-      "player": "Angerer",
-      "overall": 92,
-      "item_id": "67335157",
-      "finish": "PRISTINE HOLO"
-    },
     {
       "player": "Prinz",
       "overall": 92,
@@ -45,9 +39,9 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Gabriel",
-      "overall": 91,
-      "item_id": "134450308",
+      "player": "Sinclair",
+      "overall": 92,
+      "item_id": "100889655",
       "finish": "BASE"
     },
     {
@@ -57,9 +51,15 @@
       "finish": "BASE"
     },
     {
-      "player": "Blanc",
+      "player": "Miyama",
       "overall": 90,
-      "item_id": "100901739",
+      "item_id": "67335866",
+      "finish": "BASE"
+    },
+    {
+      "player": "Nedvěd",
+      "overall": 89,
+      "item_id": "67115099",
       "finish": "BASE"
     }
   ],
