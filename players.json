@@ -7,21 +7,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Ginola",
-      "overall": 90,
-      "item_id": "100855268",
-      "finish": "BASE"
-    },
-    {
       "player": "Sneijder",
       "overall": 90,
       "item_id": "117715262",
-      "finish": "BASE"
-    },
-    {
-      "player": "Abedi Pelé",
-      "overall": 91,
-      "item_id": "84053505",
       "finish": "BASE"
     },
     {
@@ -29,25 +17,31 @@
       "overall": 89,
       "item_id": "100710153",
       "finish": "BASE"
+    },
+    {
+      "player": "Necib",
+      "overall": 89,
+      "item_id": "134444090",
+      "finish": "BASE"
+    },
+    {
+      "player": "Pedersen",
+      "overall": 89,
+      "item_id": "67155721",
+      "finish": "BASE"
     }
   ],
   "Holographics": [
     {
-      "player": "Angerer",
-      "overall": 92,
-      "item_id": "67335157",
-      "finish": "PRISTINE HOLO"
+      "player": "Gerrard",
+      "overall": 91,
+      "item_id": "100677039",
+      "finish": "BASE"
     },
     {
       "player": "Prinz",
       "overall": 92,
       "item_id": "67384140",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Baresi",
-      "overall": 91,
-      "item_id": "67275770",
       "finish": "PRISTINE HOLO"
     },
     {
@@ -57,30 +51,30 @@
       "finish": "BASE"
     },
     {
-      "player": "Shaw",
-      "overall": 91,
-      "item_id": "67355083",
+      "player": "Seger",
+      "overall": 90,
+      "item_id": "67335839",
+      "finish": "BASE"
+    },
+    {
+      "player": "Riise",
+      "overall": 90,
+      "item_id": "100747711",
       "finish": "BASE"
     }
   ],
   "Season 1": [
     {
+      "player": "Brunner",
+      "overall": 88,
+      "item_id": "67382990",
+      "finish": "PRISTINE HOLO"
+    },
+    {
       "player": "Harder",
       "overall": 88,
       "item_id": "67368151",
       "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Mastantuono",
-      "overall": 88,
-      "item_id": "84165253",
-      "finish": "BASE"
-    },
-    {
-      "player": "Jacobo Ramón",
-      "overall": 87,
-      "item_id": "67179830",
-      "finish": "HOLO"
     },
     {
       "player": "Mora",
@@ -93,18 +87,6 @@
       "overall": 87,
       "item_id": "67368429",
       "finish": "HOLO"
-    },
-    {
-      "player": "Thompson",
-      "overall": 87,
-      "item_id": "67383677",
-      "finish": "HOLO"
-    },
-    {
-      "player": "Harder",
-      "overall": 88,
-      "item_id": "50590935",
-      "finish": "BASE"
     },
     {
       "player": "Undav",
@@ -122,6 +104,24 @@
       "player": "Alajbegović",
       "overall": 86,
       "item_id": "67184397",
+      "finish": "BASE"
+    },
+    {
+      "player": "Tresoldi",
+      "overall": 86,
+      "item_id": "67375759",
+      "finish": "BASE"
+    },
+    {
+      "player": "Yohannes",
+      "overall": 86,
+      "item_id": "67386815",
+      "finish": "HOLO"
+    },
+    {
+      "player": "Mora",
+      "overall": 87,
+      "item_id": "50411047",
       "finish": "BASE"
     }
   ]
