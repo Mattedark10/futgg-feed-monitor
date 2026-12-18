@@ -1,6 +1,12 @@
 {
   "Heroes": [
     {
+      "player": "van der Vaart",
+      "overall": 88,
+      "item_id": "100708870",
+      "finish": "BASE"
+    },
+    {
       "player": "Šašić",
       "overall": 89,
       "item_id": "67335170",
@@ -13,16 +19,10 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Keßler",
+      "player": "van der Vaart",
       "overall": 88,
-      "item_id": "67335237",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Milito",
-      "overall": 88,
-      "item_id": "67371135",
-      "finish": "PRISTINE HOLO"
+      "item_id": "67154438",
+      "finish": "BASE"
     },
     {
       "player": "Šašić",
@@ -32,12 +32,6 @@
     }
   ],
   "Holographics": [
-    {
-      "player": "Angerer",
-      "overall": 92,
-      "item_id": "67335157",
-      "finish": "PRISTINE HOLO"
-    },
     {
       "player": "Prinz",
       "overall": 92,
@@ -57,9 +51,15 @@
       "finish": "BASE"
     },
     {
-      "player": "Shaw",
-      "overall": 91,
-      "item_id": "67355083",
+      "player": "Miyama",
+      "overall": 90,
+      "item_id": "67335866",
+      "finish": "BASE"
+    },
+    {
+      "player": "Nedvěd",
+      "overall": 89,
+      "item_id": "67115099",
       "finish": "BASE"
     }
   ],
@@ -69,12 +69,6 @@
       "overall": 88,
       "item_id": "67368151",
       "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Brunner",
-      "overall": 88,
-      "item_id": "50605774",
-      "finish": "BASE"
     },
     {
       "player": "Mastantuono",
@@ -119,9 +113,15 @@
       "finish": "HOLO"
     },
     {
-      "player": "Tresoldi",
+      "player": "Nico Paz",
+      "overall": 87,
+      "item_id": "67386710",
+      "finish": "BASE"
+    },
+    {
+      "player": "Alajbegović",
       "overall": 86,
-      "item_id": "67375759",
+      "item_id": "67184397",
       "finish": "BASE"
     }
   ]
