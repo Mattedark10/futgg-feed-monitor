@@ -19,30 +19,30 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "van der Vaart",
-      "overall": 88,
-      "item_id": "67154438",
-      "finish": "BASE"
-    },
-    {
       "player": "Šašić",
       "overall": 89,
       "item_id": "226306",
+      "finish": "BASE"
+    },
+    {
+      "player": "Gomez",
+      "overall": 87,
+      "item_id": "67259282",
       "finish": "BASE"
     }
   ],
   "Holographics": [
     {
+      "player": "Angerer",
+      "overall": 92,
+      "item_id": "67335157",
+      "finish": "PRISTINE HOLO"
+    },
+    {
       "player": "Prinz",
       "overall": 92,
       "item_id": "67384140",
       "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Sinclair",
-      "overall": 92,
-      "item_id": "100889655",
-      "finish": "BASE"
     },
     {
       "player": "Nedvěd",
@@ -51,15 +51,15 @@
       "finish": "BASE"
     },
     {
-      "player": "Miyama",
+      "player": "Drogba",
       "overall": 90,
-      "item_id": "67335866",
+      "item_id": "100694728",
       "finish": "BASE"
     },
     {
-      "player": "Nedvěd",
-      "overall": 89,
-      "item_id": "67115099",
+      "player": "Blanc",
+      "overall": 90,
+      "item_id": "100901739",
       "finish": "BASE"
     }
   ],
