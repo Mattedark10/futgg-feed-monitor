@@ -19,9 +19,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Necib",
+      "player": "Tévez",
       "overall": 89,
-      "item_id": "134444090",
+      "item_id": "100938262",
       "finish": "BASE"
     },
     {
@@ -33,16 +33,22 @@
   ],
   "Holographics": [
     {
-      "player": "Gerrard",
-      "overall": 91,
-      "item_id": "100677039",
-      "finish": "BASE"
-    },
-    {
       "player": "Angerer",
       "overall": 92,
       "item_id": "67335157",
       "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Prinz",
+      "overall": 92,
+      "item_id": "67384140",
+      "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Baggio",
+      "overall": 91,
+      "item_id": "67109978",
+      "finish": "BASE"
     },
     {
       "player": "Nedvěd",
@@ -51,15 +57,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Foudy",
-      "overall": 90,
-      "item_id": "67180472",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Riise",
-      "overall": 90,
-      "item_id": "100747711",
+      "player": "Shaw",
+      "overall": 91,
+      "item_id": "67355083",
       "finish": "BASE"
     }
   ],
