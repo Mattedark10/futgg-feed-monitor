@@ -13,9 +13,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Pedersen",
+      "player": "Tévez",
       "overall": 89,
-      "item_id": "100710153",
+      "item_id": "100938262",
       "finish": "BASE"
     },
     {
@@ -57,9 +57,9 @@
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Riise",
+      "player": "Seger",
       "overall": 90,
-      "item_id": "100747711",
+      "item_id": "67335839",
       "finish": "BASE"
     }
   ],
@@ -69,6 +69,12 @@
       "overall": 88,
       "item_id": "67368151",
       "finish": "PRISTINE HOLO"
+    },
+    {
+      "player": "Brunner",
+      "overall": 88,
+      "item_id": "50605774",
+      "finish": "BASE"
     },
     {
       "player": "Mastantuono",
@@ -113,16 +119,10 @@
       "finish": "HOLO"
     },
     {
-      "player": "Nico Paz",
-      "overall": 87,
-      "item_id": "67386710",
-      "finish": "BASE"
-    },
-    {
-      "player": "Alajbegović",
+      "player": "Yohannes",
       "overall": 86,
-      "item_id": "67184397",
-      "finish": "BASE"
+      "item_id": "67386815",
+      "finish": "HOLO"
     }
   ]
 }
