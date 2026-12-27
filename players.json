@@ -39,16 +39,10 @@
       "finish": "BASE"
     },
     {
-      "player": "Angerer",
+      "player": "Sinclair",
       "overall": 92,
-      "item_id": "67335157",
-      "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "van Basten",
-      "overall": 91,
-      "item_id": "67301045",
-      "finish": "PRISTINE HOLO"
+      "item_id": "100889655",
+      "finish": "BASE"
     },
     {
       "player": "Nedvěd",
@@ -57,9 +51,15 @@
       "finish": "BASE"
     },
     {
-      "player": "Francescoli",
+      "player": "Debinha",
+      "overall": 90,
+      "item_id": "134444621",
+      "finish": "BASE"
+    },
+    {
+      "player": "Nedvěd",
       "overall": 89,
-      "item_id": "117715561",
+      "item_id": "67115099",
       "finish": "BASE"
     }
   ],
