@@ -39,27 +39,27 @@
       "finish": "BASE"
     },
     {
-      "player": "Angerer",
-      "overall": 92,
-      "item_id": "67335157",
-      "finish": "PRISTINE HOLO"
-    },
-    {
       "player": "Nedvěd",
       "overall": 90,
       "item_id": "100669531",
       "finish": "BASE"
     },
     {
-      "player": "Foudy",
+      "player": "Koeman",
       "overall": 90,
-      "item_id": "67180472",
-      "finish": "PRISTINE HOLO"
+      "item_id": "100830976",
+      "finish": "BASE"
     },
     {
-      "player": "Riise",
+      "player": "Blanc",
       "overall": 90,
-      "item_id": "100747711",
+      "item_id": "100901739",
+      "finish": "BASE"
+    },
+    {
+      "player": "Debinha",
+      "overall": 90,
+      "item_id": "134444621",
       "finish": "BASE"
     }
   ],
