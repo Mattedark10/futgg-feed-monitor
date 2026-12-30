@@ -39,15 +39,15 @@
       "finish": "BASE"
     },
     {
+      "player": "van Basten",
+      "overall": 91,
+      "item_id": "67301045",
+      "finish": "PRISTINE HOLO"
+    },
+    {
       "player": "Nedvěd",
       "overall": 90,
       "item_id": "100669531",
-      "finish": "BASE"
-    },
-    {
-      "player": "Koeman",
-      "overall": 90,
-      "item_id": "100830976",
       "finish": "BASE"
     },
     {
@@ -57,9 +57,9 @@
       "finish": "BASE"
     },
     {
-      "player": "Debinha",
-      "overall": 90,
-      "item_id": "134444621",
+      "player": "Shaw",
+      "overall": 91,
+      "item_id": "67355083",
       "finish": "BASE"
     }
   ],
