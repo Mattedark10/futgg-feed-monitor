@@ -1,9 +1,15 @@
 {
   "Heroes": [
     {
-      "player": "Abedi Pelé",
-      "overall": 91,
-      "item_id": "117607937",
+      "player": "Völler",
+      "overall": 90,
+      "item_id": "100829972",
+      "finish": "BASE"
+    },
+    {
+      "player": "Paulo Futre",
+      "overall": 90,
+      "item_id": "100877397",
       "finish": "BASE"
     },
     {
@@ -22,12 +28,6 @@
       "player": "Necib",
       "overall": 89,
       "item_id": "134444090",
-      "finish": "BASE"
-    },
-    {
-      "player": "Francescoli",
-      "overall": 89,
-      "item_id": "84161129",
       "finish": "BASE"
     }
   ],
@@ -65,27 +65,39 @@
   ],
   "Season 1": [
     {
-      "player": "Diani",
-      "overall": 88,
-      "item_id": "67336225",
-      "finish": "BASE"
-    },
-    {
       "player": "Harder",
       "overall": 88,
       "item_id": "67368151",
       "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Brunner",
+      "player": "Mastantuono",
       "overall": 88,
-      "item_id": "50605774",
+      "item_id": "84165253",
       "finish": "BASE"
+    },
+    {
+      "player": "Jacobo Ramón",
+      "overall": 87,
+      "item_id": "67179830",
+      "finish": "HOLO"
     },
     {
       "player": "Mora",
       "overall": 87,
       "item_id": "67188263",
+      "finish": "HOLO"
+    },
+    {
+      "player": "Bonny",
+      "overall": 87,
+      "item_id": "67368429",
+      "finish": "HOLO"
+    },
+    {
+      "player": "Thompson",
+      "overall": 87,
+      "item_id": "67383677",
       "finish": "HOLO"
     },
     {
@@ -111,18 +123,6 @@
       "overall": 86,
       "item_id": "67184397",
       "finish": "BASE"
-    },
-    {
-      "player": "Bischof",
-      "overall": 86,
-      "item_id": "67372629",
-      "finish": "HOLO"
-    },
-    {
-      "player": "Yohannes",
-      "overall": 86,
-      "item_id": "67386815",
-      "finish": "HOLO"
     }
   ]
 }
