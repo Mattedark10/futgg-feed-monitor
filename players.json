@@ -1,21 +1,21 @@
 {
   "Heroes": [
     {
-      "player": "Abedi Pelé",
-      "overall": 91,
-      "item_id": "117607937",
+      "player": "Völler",
+      "overall": 90,
+      "item_id": "100829972",
       "finish": "BASE"
     },
     {
-      "player": "Pedersen",
-      "overall": 89,
-      "item_id": "100710153",
+      "player": "Paulo Futre",
+      "overall": 90,
+      "item_id": "100877397",
       "finish": "BASE"
     },
     {
-      "player": "Park Ji Sung",
-      "overall": 89,
-      "item_id": "100929769",
+      "player": "Sneijder",
+      "overall": 90,
+      "item_id": "117715262",
       "finish": "BASE"
     },
     {
@@ -39,10 +39,10 @@
       "finish": "BASE"
     },
     {
-      "player": "Abedi Pelé",
-      "overall": 91,
-      "item_id": "117607937",
-      "finish": "BASE"
+      "player": "Angerer",
+      "overall": 92,
+      "item_id": "67335157",
+      "finish": "PRISTINE HOLO"
     },
     {
       "player": "Nedvěd",
@@ -51,15 +51,15 @@
       "finish": "BASE"
     },
     {
-      "player": "Cha Bum Kun",
-      "overall": 89,
-      "item_id": "100854504",
-      "finish": "BASE"
+      "player": "Foudy",
+      "overall": 90,
+      "item_id": "67180472",
+      "finish": "PRISTINE HOLO"
     },
     {
-      "player": "Debinha",
+      "player": "Seger",
       "overall": 90,
-      "item_id": "134444621",
+      "item_id": "67335839",
       "finish": "BASE"
     }
   ],
@@ -69,12 +69,6 @@
       "overall": 88,
       "item_id": "67368151",
       "finish": "PRISTINE HOLO"
-    },
-    {
-      "player": "Brunner",
-      "overall": 88,
-      "item_id": "50605774",
-      "finish": "BASE"
     },
     {
       "player": "Mastantuono",
@@ -119,10 +113,16 @@
       "finish": "HOLO"
     },
     {
-      "player": "Yohannes",
+      "player": "Nico Paz",
+      "overall": 87,
+      "item_id": "67386710",
+      "finish": "BASE"
+    },
+    {
+      "player": "Alajbegović",
       "overall": 86,
-      "item_id": "67386815",
-      "finish": "HOLO"
+      "item_id": "67184397",
+      "finish": "BASE"
     }
   ]
 }
